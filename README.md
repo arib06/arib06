@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hi there 👋, I'm Mohammed Arib
 
-<!--
-**arib06/arib06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Full Stack Developer at BugQore
 
-Here are some ideas to get you started:
+I'm a passionate **Full Stack Developer** at **BugQore**, where I build scalable, high-performance web applications and solve real-world problems with modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+* 💼 Full Stack Developer at **BugQore**
+* 🌱 Continuously learning new technologies and best practices
+* 🔭 Passionate about building scalable web applications
+* 💡 Love solving complex problems and creating clean, maintainable code
+* 🤝 Open to collaborating on exciting open-source and innovative projects
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* TypeScript
+* React.js
+* Next.js
+* Tailwind CSS
+* Bootstrap
+
+### Backend
+
+* Node.js
+* Express.js
+* NestJS
+* REST APIs
+* GraphQL
+
+### Database
+
+* MongoDB
+* MySQL
+* PostgreSQL
+* Firebase
+
+### Tools & Technologies
+
+* Git & GitHub
+* Docker
+* Postman
+* VS Code
+* Linux
+* Vercel
+* Netlify
+
+---
+
+
+## 📌 Current Focus
+
+* Building scalable full-stack applications
+* Writing clean and efficient code
+* Learning cloud technologies and DevOps
+* Exploring AI-powered web applications
+
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to check out my repositories and connect with me.
